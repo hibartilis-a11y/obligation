@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Chapitre 3 – Les obligations</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--blue:#1565c0;
+--green:#2e7d32;
+--light:#f4f6f9;
+--dark:#263238;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:var(--light);
+color:var(--dark);
+}
+
+header{
+background:linear-gradient(120deg,var(--blue),var(--green));
+color:white;
+padding:40px;
+text-align:center;
+}
+
+section{
+background:white;
+margin:25px auto;
+padding:25px;
+width:90%;
+max-width:1100px;
+border-radius:14px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+animation:fade 0.7s ease;
+}
+
+h2{color:var(--blue);}
+h3{color:var(--green);}
+
+img{
+width:100%;
+border-radius:12px;
+margin:15px 0;
+transition:0.4s;
+}
+img:hover{transform:scale(1.03);}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+th,td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+th{
+background:var(--blue);
+color:white;
+}
+
+.quiz button{
+padding:10px 18px;
+margin:8px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+color:white;
+}
+.true{background:#2e7d32;}
+.false{background:#c62828;}
+
+.mode{
+position:fixed;
+bottom:15px;
+right:15px;
+}
+.mode button{
+padding:10px;
+border:none;
+border-radius:10px;
+background:var(--blue);
+color:white;
+cursor:pointer;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Chapitre 3 : Les obligations et les contrats</h1>
+<p>1ère année Bac – Économie et Organisation Administrative des Entreprises</p>
+</header>
+
+<section>
+<h2>I. Les obligations</h2>
+
+<h3>1. Notion d’obligation</h3>
+<p>
+L'obligation est un lien de droit par lequel une personne appelée <strong>débiteur</strong> s'engage
+à donner, à faire ou à ne pas faire quelque chose au profit d'une autre personne appelée <strong>créancier</strong>.
+</p>
+
+<table>
+<tr><th>Débiteur</th><th>Obligation</th><th>Créancier</th></tr>
+<tr><td>Acheteur</td><td>Paiement du prix</td><td>Commerçant</td></tr>
+<tr><td>Locataire</td><td>Paiement du loyer</td><td>Propriétaire</td></tr>
+</table>
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="Contrat">
+
+<h3>Mise en situation</h3>
+<ul>
+<li>M. Anas prête 10 000 DH à M. Badr → Badr doit rembourser dans les délais convenus.</li>
+<li>Farouk achète une marchandise chez Omar :
+<ul>
+<li>Farouk doit payer le prix.</li>
+<li>Omar doit livrer la marchandise conforme.</li>
+</ul>
+</li>
+</ul>
+</section>
+
+<section>
+<h3>2. Classification des obligations</h3>
+
+<h4>a. Selon la source</h4>
+<ul>
+<li><strong>Acte juridique :</strong> contrat de vente, de travail…</li>
+<li><strong>Obligation légale :</strong> impôts imposés par la loi.</li>
+<li><strong>Fait juridique :</strong> dommage causé involontairement.</li>
+</ul>
+
+<img src="https://images.unsplash.com/photo-1450101215322-bf5cd27642fc" alt="Loi et contrat">
+
+<h4>b. Selon l’objet</h4>
+<table>
+<tr><th>Type</th><th>Exemple</th></tr>
+<tr><td>Donner</td><td>Livrer une voiture vendue</td></tr>
+<tr><td>Faire</td><td>Transporter une marchandise</td></tr>
+<tr><td>Ne pas faire</td><td>Ne pas concurrencer</td></tr>
+</table>
+
+<h4>c. Selon les effets</h4>
+<ul>
+<li><strong>Obligation de résultat :</strong> le résultat doit être atteint.</li>
+<li><strong>Obligation de moyen :</strong> tous les efforts sans garantie de résultat.</li>
+</ul>
+</section>
+
+<section>
+<h3>3. Preuves des obligations</h3>
+<ul>
+<li>Preuve écrite (acte authentique, sous seing privé)</li>
+<li>Preuve par témoin</li>
+<li>Aveu</li>
+<li>Serment</li>
+</ul>
+</section>
+
+<section>
+<h2>🧠 Quiz rapide</h2>
+<p>Une obligation légale provient d’un contrat.</p>
+<div class="quiz">
+<button class="true" onclick="quiz(false)">Vrai</button>
+<button class="false" onclick="quiz(true)">Faux</button>
+<p id="res"></p>
+</div>
+</section>
+
+<section id="inspection">
+<h2>🧑‍🏫 Mode Inspection pédagogique</h2>
+<ul>
+<li>Objectif : Comprendre les obligations juridiques</li>
+<li>Compétence : Identifier source – objet – effet</li>
+<li>Démarche : Active – situations concrètes</li>
+<li>Évaluation : formative (quiz)</li>
+</ul>
+</section>
+
+<div class="mode">
+<button onclick="toggle()">Mode Élève / Inspection</button>
+</div>
+
+<script>
+function quiz(correct){
+document.getElementById("res").innerHTML =
+correct ? "✅ Bonne réponse" : "❌ Réessaie";
+}
+
+function toggle(){
+let i=document.getElementById("inspection");
+i.style.display = i.style.display==="none"?"block":"none";
+}
+</script>
+
+</body>
+</html>
